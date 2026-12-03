@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #f6f3ec;
-  --surface: #ede8dd;
-  --surface-elevated: #fbf9f4;
-  --ink: #171614;
-  --ink-muted: #5c5852;
-  --ink-subtle: #8b857c;
-  --accent: #c25934;
-  --accent-hover: #a84927;
-  --accent-soft: rgba(194, 89, 52, 0.1);
-  --border: rgba(23, 22, 20, 0.11);
-  --border-strong: rgba(23, 22, 20, 0.22);
-  --status-online: #3d7a5a;
+  --bg: #111210;
+  --surface: #191a17;
+  --surface-elevated: #1f201d;
+  --ink: #f0eee8;
+  --ink-muted: #aaa79e;
+  --ink-subtle: #77766f;
+  --accent: #c78368;
+  --accent-hover: #dda088;
+  --accent-soft: rgba(199, 131, 104, 0.12);
+  --border: rgba(240, 238, 232, 0.1);
+  --border-strong: rgba(240, 238, 232, 0.2);
+  --status-online: #8ca88e;
 }
 
 @theme inline {
@@ -83,8 +83,8 @@ body {
 
 /* Subtle paper grain overlay */
 .paper-grain {
-  background-image: radial-gradient(rgba(23, 22, 20, 0.045) 1px, transparent 0);
-  background-size: 24px 24px;
+  background-image: radial-gradient(rgba(240, 238, 232, 0.035) 1px, transparent 0);
+  background-size: 30px 30px;
 }
 
 @media (prefers-reduced-motion: reduce) {
