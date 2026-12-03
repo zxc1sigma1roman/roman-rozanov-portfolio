@@ -129,6 +129,62 @@ function CafeLemonComposition() {
   );
 }
 
+function SakheliComposition() {
+  return (
+    <div className="relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#1D1214] p-5 text-[#F5EFE6] sm:p-7">
+      {/* Subtle burgundy/terracotta glow */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-12 -top-12 h-52 w-52 rounded-full bg-[#B5543A]/28 blur-3xl transition-transform duration-700 group-hover:scale-125"
+      />
+
+      {/* Mock site top bar */}
+      <div className="relative z-10 flex items-center justify-between border-b border-[#F5EFE6]/12 pb-3 text-[10px] font-mono uppercase tracking-[0.18em] text-[#F5EFE6]/65">
+        <span>SAKHELI. · Tbilisi</span>
+        <span>Story · Menu · Reserve</span>
+      </div>
+
+      {/* Center editorial hero mockup */}
+      <div className="relative z-10 my-auto grid grid-cols-12 items-center gap-4 py-4">
+        <div className="col-span-8 space-y-2.5">
+          <span className="inline-block rounded-full border border-[#F5EFE6]/20 px-2.5 py-0.5 text-[10px] uppercase tracking-[0.16em] text-[#DF9B82]">
+            Contemporary Georgian
+          </span>
+          <p className="font-serif text-3xl leading-[0.98] tracking-tight text-[#FAF5EE] sm:text-4xl">
+            A new perspective on
+            <span className="block italic text-[#DF9B82]">Georgian taste.</span>
+          </p>
+          <div className="flex items-center gap-2 pt-1">
+            <span className="inline-flex h-6 items-center rounded-full bg-[#F5EFE6] px-3 text-[10px] font-medium text-[#1D1214]">
+              Reserve a table
+            </span>
+            <span className="inline-flex h-6 items-center rounded-full border border-[#F5EFE6]/25 px-3 text-[10px] text-[#F5EFE6]/80">
+              Explore menu
+            </span>
+          </div>
+        </div>
+
+        {/* Minimalist wine/plate card */}
+        <div className="col-span-4 flex justify-end">
+          <div className="flex aspect-[3/4] w-full max-w-[118px] flex-col items-center justify-between rounded-xl border border-[#F5EFE6]/15 bg-gradient-to-b from-[#2B1B1E] to-[#1A1012] p-3 transition-transform duration-500 group-hover:-translate-y-1">
+            <div className="mt-2 h-8 w-8 rounded-full border border-[#DF9B82]/45 bg-[#B5543A]/25" />
+            <div className="w-full space-y-1.5 pb-1">
+              <div className="h-1 w-3/4 rounded-full bg-[#F5EFE6]/25" />
+              <div className="h-1 w-1/2 rounded-full bg-[#F5EFE6]/15" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom UI strip */}
+      <div className="relative z-10 flex items-center justify-between border-t border-[#F5EFE6]/10 pt-3 text-[10px] font-mono text-[#F5EFE6]/50">
+        <span>41°43′ N 44°48′ E</span>
+        <span>Concept Preview</span>
+      </div>
+    </div>
+  );
+}
+
 export function ProjectCard({ project, index }: ProjectCardProps) {
   const [showPendingNote, setShowPendingNote] = useState(false);
   const hasLiveUrl = Boolean(project.url && project.url.trim().length > 0);
@@ -164,6 +220,8 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             />
           ) : project.previewTheme === "freduccio" ? (
             <FreduccioComposition />
+          ) : project.previewTheme === "sakheli" ? (
+            <SakheliComposition />
           ) : (
             <CafeLemonComposition />
           )}

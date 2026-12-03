@@ -1,4 +1,4 @@
-export type ProjectTheme = "freduccio" | "cafe-lemon";
+export type ProjectTheme = "freduccio" | "cafe-lemon" | "sakheli";
 
 export interface ProjectItem {
   id: string;
@@ -74,6 +74,17 @@ export const siteConfig = {
       previewImage: null,
       previewTheme: "cafe-lemon",
       domainLabel: "cafe-lemon.batumi",
+    },
+    {
+      id: "sakheli",
+      name: "SAKHELI",
+      category: "Restaurant website",
+      description:
+        "A contemporary Georgian cuisine restaurant concept in Tbilisi.",
+      url: "https://neat-paper-31869216.figma.site",
+      previewImage: null,
+      previewTheme: "sakheli",
+      domainLabel: "neat-paper-31869216.figma.site",
     },
   ] satisfies ProjectItem[],
 
