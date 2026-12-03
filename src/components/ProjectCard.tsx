@@ -66,69 +66,6 @@ function FreduccioComposition() {
   );
 }
 
-function CafeLemonComposition() {
-  return (
-    <div className="relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#F3EFE2] p-5 text-[#1B1F1B] sm:p-7">
-      {/* Soft sunlit accent glow */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-10 -right-10 h-52 w-52 rounded-full bg-[#E3C44E]/28 blur-3xl transition-transform duration-700 group-hover:scale-125"
-      />
-
-      {/* Mock site top bar */}
-      <div className="relative z-10 flex items-center justify-between border-b border-[#1B1F1B]/12 pb-3 text-[10px] font-mono uppercase tracking-[0.18em] text-[#1B1F1B]/60">
-        <span className="flex items-center gap-1.5">
-          <span className="h-2 w-2 rounded-full bg-[#D9B42A]" />
-          Cafe Lemon
-        </span>
-        <span>Coffee · Pastry · Batumi</span>
-      </div>
-
-      {/* Center grid composition */}
-      <div className="relative z-10 my-auto grid grid-cols-12 items-center gap-4 py-4">
-        <div className="col-span-5">
-          <div className="flex aspect-square w-full max-w-[132px] flex-col justify-between rounded-2xl border border-[#1B1F1B]/12 bg-[#FAF8F1] p-3.5 shadow-xs transition-transform duration-500 group-hover:-translate-y-1">
-            <div className="flex items-center justify-between">
-              <span className="h-6 w-6 rounded-full bg-[#E7C84B]" />
-              <span className="font-mono text-[9px] uppercase tracking-wider text-[#1B1F1B]/45">
-                01
-              </span>
-            </div>
-            <div className="space-y-1.5">
-              <div className="h-1.5 w-4/5 rounded-full bg-[#1B1F1B]/20" />
-              <div className="h-1.5 w-2/3 rounded-full bg-[#1B1F1B]/12" />
-            </div>
-          </div>
-        </div>
-
-        <div className="col-span-7 space-y-2.5">
-          <span className="inline-block rounded-full bg-[#1B1F1B]/7 px-2.5 py-0.5 text-[10px] uppercase tracking-[0.16em] text-[#1B1F1B]/70">
-            Specialty Cafe
-          </span>
-          <p className="font-serif text-3xl leading-[0.98] tracking-tight text-[#1B1F1B] sm:text-4xl">
-            Sunlit coffee
-            <span className="block italic text-[#5C5852]">&amp; fresh citrus.</span>
-          </p>
-          <div className="flex items-center gap-2 pt-1">
-            <span className="inline-flex h-6 items-center rounded-full bg-[#1B1F1B] px-3 text-[10px] font-medium text-[#FAF8F1]">
-              View drinks
-            </span>
-            <span className="inline-flex h-6 items-center rounded-full border border-[#1B1F1B]/20 px-3 text-[10px] text-[#1B1F1B]/75">
-              Find us
-            </span>
-          </div>
-        </div>
-      </div>
-
-      {/* Bottom UI strip */}
-      <div className="relative z-10 flex items-center justify-between border-t border-[#1B1F1B]/10 pt-3 text-[10px] font-mono text-[#1B1F1B]/50">
-        <span>Batumi Coast</span>
-        <span>Concept Preview</span>
-      </div>
-    </div>
-  );
-}
-
 function SakheliComposition() {
   return (
     <div className="relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#1D1214] p-5 text-[#F5EFE6] sm:p-7">
@@ -185,6 +122,64 @@ function SakheliComposition() {
   );
 }
 
+function MaraniComposition() {
+  return (
+    <div className="relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#E9E3D4] p-5 text-[#24352A] sm:p-8">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-14 -top-20 h-72 w-72 rounded-full bg-[#B58655]/25 blur-3xl transition-transform duration-700 group-hover:scale-110"
+      />
+      <div className="relative z-10 flex items-center justify-between border-b border-[#24352A]/15 pb-3 text-[10px] font-mono uppercase tracking-[0.18em] text-[#24352A]/65">
+        <span>Shervashidze · Adjara</span>
+        <span>Wines · Marani · Nalia</span>
+      </div>
+
+      <div className="relative z-10 my-auto grid grid-cols-12 items-center gap-4 py-5 sm:gap-8">
+        <div className="col-span-7 space-y-3">
+          <span className="inline-block rounded-full border border-[#3D6349]/30 px-3 py-1 text-[10px] uppercase tracking-[0.16em] text-[#3D6349]">
+            Family winery · Keda
+          </span>
+          <p className="font-serif text-3xl leading-[0.98] tracking-tight text-[#24352A] sm:text-5xl">
+            Mountain wines,
+            <span className="block italic text-[#8B4A3D]">made to be shared.</span>
+          </p>
+          <p className="max-w-md text-xs leading-relaxed text-[#24352A]/70 sm:text-sm">
+            Chkhaveri, qvevri, and a generous Adjarian table among the vineyards.
+          </p>
+          <div className="flex items-center gap-2 pt-1">
+            <span className="inline-flex h-7 items-center rounded-full bg-[#3D6349] px-3.5 text-[10px] font-medium text-[#F7F3EA]">
+              Discover the winery
+            </span>
+            <span className="inline-flex h-7 items-center rounded-full border border-[#24352A]/20 px-3.5 text-[10px] text-[#24352A]/75">
+              38 km from Batumi
+            </span>
+          </div>
+        </div>
+
+        <div className="col-span-5 flex justify-end">
+          <div className="relative flex aspect-[4/5] w-full max-w-[190px] flex-col justify-between overflow-hidden rounded-[48%_48%_14px_14px] border border-[#24352A]/15 bg-gradient-to-b from-[#AFC0A5] via-[#788E70] to-[#425B47] p-3 shadow-lg shadow-[#24352A]/10 transition-transform duration-500 group-hover:-translate-y-1 sm:p-5">
+            <div aria-hidden="true" className="absolute inset-0 opacity-40">
+              <div className="absolute left-1/2 top-0 h-1/2 w-1/2 -translate-x-1/2 rounded-full bg-[#E9D8A8]/70 blur-2xl" />
+              <div className="absolute bottom-0 left-[-20%] h-2/3 w-[140%] rotate-[-12deg] border-t border-[#E9E3D4]/55" />
+              <div className="absolute bottom-[-12%] left-[-15%] h-2/3 w-[140%] rotate-[9deg] border-t border-[#E9E3D4]/45" />
+            </div>
+            <span className="relative text-[9px] font-mono uppercase tracking-[0.18em] text-white/85">41°35′ N · Keda</span>
+            <div className="relative rounded-lg border border-white/25 bg-[#24352A]/35 p-3 text-[#F7F3EA] backdrop-blur-sm">
+              <span className="block font-serif text-lg leading-tight sm:text-xl">From our<br />mountain cellar</span>
+              <span className="mt-2 block text-[9px] uppercase tracking-[0.15em] text-white/70">Small batch · family made</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="relative z-10 flex items-center justify-between border-t border-[#24352A]/15 pt-3 text-[10px] font-mono text-[#24352A]/55">
+        <span>Family wine · Adjarian table · Nalia cottages</span>
+        <span>Visit Keda, Adjara</span>
+      </div>
+    </div>
+  );
+}
+
 export function ProjectCard({ project, index }: ProjectCardProps) {
   const [showPendingNote, setShowPendingNote] = useState(false);
   const hasLiveUrl = Boolean(project.url && project.url.trim().length > 0);
@@ -223,7 +218,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           ) : project.previewTheme === "sakheli" ? (
             <SakheliComposition />
           ) : (
-            <CafeLemonComposition />
+            <MaraniComposition />
           )}
         </div>
       </div>
