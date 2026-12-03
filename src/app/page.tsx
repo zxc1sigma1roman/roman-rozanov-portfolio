@@ -134,7 +134,7 @@ export default function Home() {
               </div>
             </Reveal>
 
-            <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10">
+            <div className="mt-12 grid grid-cols-1 gap-8 lg:gap-10">
               {siteConfig.projects.map((project, idx) => (
                 <Reveal key={project.id} delayMs={idx * 100}>
                   <ProjectCard project={project} index={idx} />
