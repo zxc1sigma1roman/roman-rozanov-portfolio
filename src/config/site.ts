@@ -59,7 +59,7 @@ export const siteConfig = {
       description:
         "A modern website concept for a breakfast cafe in Batumi.",
       url: "https://freeduchio-sooty.vercel.app",
-      previewImage: null,
+      previewImage: "https://freeduchio-sooty.vercel.app/images/hero.png",
       previewTheme: "freduccio",
       domainLabel: "freeduchio-sooty.vercel.app",
     },
@@ -70,7 +70,7 @@ export const siteConfig = {
       description:
         "A contemporary Georgian cuisine restaurant concept in Tbilisi.",
       url: "https://neat-paper-31869216.figma.site",
-      previewImage: null,
+      previewImage: "https://neat-paper-31869216.figma.site/images/sakheli/hero.webp",
       previewTheme: "sakheli",
       domainLabel: "neat-paper-31869216.figma.site",
     },
@@ -81,7 +81,7 @@ export const siteConfig = {
       description:
         "A warm, editorial website for a family winery, mountain wines, Georgian supra, and Nalia cottages in Adjara.",
       url: "https://ais-pre-kyfhx2xz7v4qpmg4wvtqid-204445754719.europe-west1.run.app",
-      previewImage: null,
+      previewImage: "https://ais-pre-kyfhx2xz7v4qpmg4wvtqid-204445754719.europe-west1.run.app/src/assets/images/hero_keda_vineyard_1796304142563.jpg",
       previewTheme: "marani",
       domainLabel: "ais-pre-kyfhx2xz7v4qpmg4wvtqid-204445754719.europe-west1.run.app",
     },
