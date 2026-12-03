@@ -1,4 +1,4 @@
-export type ProjectTheme = "freduccio" | "cafe-lemon" | "sakheli";
+export type ProjectTheme = "freduccio" | "sakheli" | "marani";
 
 export interface ProjectItem {
   id: string;
@@ -64,18 +64,6 @@ export const siteConfig = {
       domainLabel: "freeduchio-sooty.vercel.app",
     },
     {
-      id: "cafe-lemon",
-      name: "Cafe Lemon",
-      category: "Cafe website",
-      description:
-        "A contemporary website concept for a cafe in Batumi.",
-      // Configurable project URL placeholder — replace "" with the final public URL when live
-      url: "",
-      previewImage: null,
-      previewTheme: "cafe-lemon",
-      domainLabel: "cafe-lemon.batumi",
-    },
-    {
       id: "sakheli",
       name: "SAKHELI",
       category: "Restaurant website",
@@ -85,6 +73,17 @@ export const siteConfig = {
       previewImage: null,
       previewTheme: "sakheli",
       domainLabel: "neat-paper-31869216.figma.site",
+    },
+    {
+      id: "shervashidze-marani",
+      name: "Shervashidze Marani",
+      category: "Winery & guest cottages",
+      description:
+        "A warm, editorial website for a family winery, mountain wines, Georgian supra, and Nalia cottages in Adjara.",
+      url: "https://ais-pre-kyfhx2xz7v4qpmg4wvtqid-204445754719.europe-west1.run.app",
+      previewImage: null,
+      previewTheme: "marani",
+      domainLabel: "ais-pre-kyfhx2xz7v4qpmg4wvtqid-204445754719.europe-west1.run.app",
     },
   ] satisfies ProjectItem[],
 
