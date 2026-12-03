@@ -6,6 +6,7 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
+import { LocaleProvider } from "@/components/LocaleProvider";
 
 const instrumentSerif = Instrument_Serif({
   weight: ["400"],
@@ -52,7 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${instrumentSerif.variable} ${plusJakarta.variable} ${ibmPlexMono.variable} antialiased`}
     >
       <body className="min-h-screen flex flex-col bg-bg text-ink">
-        {children}
+        <LocaleProvider>{children}</LocaleProvider>
       </body>
     </html>
   );
