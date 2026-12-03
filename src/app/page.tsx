@@ -1,11 +1,20 @@
+"use client";
+
 import { Navbar } from "@/components/Navbar";
 import { PortraitFrame } from "@/components/PortraitFrame";
 import { ProjectCard } from "@/components/ProjectCard";
 import { Reveal } from "@/components/Reveal";
 import { CurrentYear } from "@/components/CurrentYear";
 import { siteConfig } from "@/config/site";
+import { useLocale } from "@/components/LocaleProvider";
 
 export default function Home() {
+  const { copy } = useLocale();
+  const services = siteConfig.services.map((service, index) => ({
+    ...service,
+    title: copy.services[index][0],
+    summary: copy.services[index][1],
+  }));
   return (
     <div className="relative flex min-h-screen flex-col">
       <Navbar />
@@ -30,7 +39,7 @@ export default function Home() {
                       <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--status-online)] opacity-60" />
                       <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--status-online)]" />
                     </span>
-                    {siteConfig.availability}
+                    {copy.availability}
                   </span>
                   <span className="font-mono text-xs uppercase tracking-[0.14em] text-ink-subtle">
                     {siteConfig.name}
@@ -41,9 +50,9 @@ export default function Home() {
                   style={{ animationDelay: "90ms" }}
                   className="animate-fade-up mt-7 font-serif text-[2.75rem] leading-[1.03] tracking-tight text-ink sm:text-6xl lg:text-[4.25rem]"
                 >
-                  {siteConfig.hero.headlinePrefix}
+                  {copy.headline}
                   <span className="italic text-accent">
-                    {siteConfig.hero.headlineEmphasis}
+                    {copy.emphasis}
                   </span>
                 </h1>
 
@@ -51,7 +60,7 @@ export default function Home() {
                   style={{ animationDelay: "180ms" }}
                   className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg"
                 >
-                  {siteConfig.hero.supportingText}
+                  {copy.intro}
                 </p>
 
                 <div
@@ -62,7 +71,7 @@ export default function Home() {
                     href="#work"
                     className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-medium text-surface-elevated transition-all duration-200 hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   >
-                    <span>{siteConfig.hero.primaryCta}</span>
+                    <span>{copy.workCta}</span>
                     <svg
                       aria-hidden="true"
                       viewBox="0 0 16 16"
@@ -83,7 +92,7 @@ export default function Home() {
                     href="#contact"
                     className="inline-flex items-center rounded-full border border-border-strong bg-surface-elevated/70 px-6 py-3 text-sm font-medium text-ink transition-colors duration-200 hover:border-ink hover:bg-surface"
                   >
-                    {siteConfig.hero.secondaryCta}
+                    {copy.contactCta}
                   </a>
                 </div>
 
@@ -92,7 +101,7 @@ export default function Home() {
                   style={{ animationDelay: "340ms" }}
                   className="animate-fade-up mt-12 flex flex-wrap items-center gap-x-8 gap-y-2 border-t border-border pt-5 text-xs font-mono uppercase tracking-[0.14em] text-ink-subtle"
                 >
-                  <span>{siteConfig.role}</span>
+                  <span>{copy.footerRole}</span>
                   <span>{siteConfig.location}</span>
                 </div>
               </div>
@@ -122,14 +131,14 @@ export default function Home() {
               <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
                 <div>
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-accent">
-                    Selected work
+                    {copy.workEyebrow}
                   </span>
                   <h2 className="mt-2 font-serif text-4xl tracking-tight text-ink sm:text-5xl">
-                    Recent concepts &amp; websites
+                    {copy.workTitle}
                   </h2>
                 </div>
                 <p className="max-w-xs text-sm leading-relaxed text-ink-muted">
-                  Thoughtful digital experiences tailored for hospitality and local businesses in Batumi.
+                  {copy.workNote}
                 </p>
               </div>
             </Reveal>
@@ -160,10 +169,10 @@ export default function Home() {
 
               <Reveal delayMs={100} className="order-1 lg:order-2 lg:col-span-7">
                 <span className="font-mono text-xs uppercase tracking-[0.16em] text-accent">
-                  About me
+                  {copy.aboutEyebrow}
                 </span>
                 <h2 className="mt-4 font-serif text-3xl leading-[1.2] tracking-tight text-ink sm:text-4xl lg:text-[2.75rem]">
-                  {siteConfig.about.text}
+                  {copy.about}
                 </h2>
                 <div className="mt-8 flex items-center gap-3 text-xs font-mono uppercase tracking-[0.14em] text-ink-subtle">
                   <span className="h-px w-8 bg-border-strong" />
@@ -181,16 +190,16 @@ export default function Home() {
               <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
                 <div className="lg:col-span-4">
                   <span className="font-mono text-xs uppercase tracking-[0.16em] text-accent">
-                    Services
+                    {copy.servicesEyebrow}
                   </span>
                   <h2 className="mt-2 font-serif text-4xl tracking-tight text-ink sm:text-5xl">
-                    How I can help
+                    {copy.servicesTitle}
                   </h2>
                 </div>
 
                 <div className="lg:col-span-8">
                   <ul className="divide-y divide-border border-y border-border">
-                    {siteConfig.services.map((service) => (
+                    {services.map((service) => (
                       <li
                         key={service.number}
                         className="group flex flex-col gap-2 py-7 transition-colors duration-200 sm:flex-row sm:items-baseline sm:justify-between sm:gap-8"
@@ -229,13 +238,13 @@ export default function Home() {
                 <div className="relative z-10 flex flex-col justify-between gap-10 lg:flex-row lg:items-end">
                   <div className="max-w-xl">
                     <span className="font-mono text-xs uppercase tracking-[0.16em] text-[#E6B89C]">
-                      Contact
+                      {copy.contactEyebrow}
                     </span>
                     <h2 className="mt-3 font-serif text-4xl leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-                      {siteConfig.contact.headline}
+                      {copy.contactTitle}
                     </h2>
                     <p className="mt-4 text-base leading-relaxed text-surface-elevated/75 sm:text-lg">
-                      {siteConfig.contact.supportingText}
+                      {copy.contactText}
                     </p>
                   </div>
 
@@ -258,10 +267,10 @@ export default function Home() {
                           fill="currentColor"
                         />
                       </svg>
-                      <span>Telegram · {siteConfig.contact.telegram.handle}</span>
+                      <span>{copy.telegram} · {siteConfig.contact.telegram.handle}</span>
                     </a>
                     <span className="font-mono text-xs text-surface-elevated/55">
-                      Direct message on Telegram
+                      {copy.telegram}
                     </span>
                   </div>
                 </div>
@@ -277,7 +286,7 @@ export default function Home() {
           <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:gap-3">
             <span className="font-serif text-lg text-ink">{siteConfig.name}</span>
             <span className="hidden text-ink-subtle sm:inline">·</span>
-            <span>{siteConfig.role}</span>
+            <span>{copy.footerRole}</span>
             <span className="hidden text-ink-subtle sm:inline">·</span>
             <span>{siteConfig.location}</span>
           </div>
